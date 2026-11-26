@@ -18,7 +18,7 @@ E#t      ;##D.    L##, EG.      EG.              .G#t        tt ..         G#E
 
 
 **Created By:**
-@Nevio-Source
+@Clavitus-src
 
 A secure CLI‑based password generator with support for customizable length, Unicode options, and breach checking.
 
